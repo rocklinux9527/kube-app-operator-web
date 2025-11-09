@@ -1,7 +1,7 @@
 # **1.基础环境**
-
 $ npm --version
   7.10.0
+
 $ node --version
 v16.0.0
 
